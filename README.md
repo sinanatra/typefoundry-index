@@ -14,7 +14,8 @@ A list of type foundries sorted by country.
 - [Kulim Park](https://noponies.github.io/Kulim-Park/) 
 - [Manrope](https://manropefont.com/) 
 - [Optician Sans](https://optician-sans.com/) 
-- [Recursive Sans & Mono](https://www.recursive.design/) 
+- [Recursive Sans & Mono](https://www.recursive.design/)
+- [Uncut](https://uncut.wtf)
 - [Violet Sans](https://github.com/violetoffice/violet_sans) 
 
 ### 🇦🇷 Argentina
